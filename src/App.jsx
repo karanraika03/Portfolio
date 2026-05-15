@@ -10,6 +10,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Projects from "./pages/Project";
 import Footer from "./components/Footer";
+import HireMe from "./pages/HireMe";
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/projects" element={<Projects />} />
+            <Route path="/hireme" element={<HireMe />} />
           </Routes>
         </div>
         <Footer />

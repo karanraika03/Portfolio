@@ -67,27 +67,15 @@ const Navbar = () => {
 
             </ul>
 
+            <Link to="/hireme">
+                <button
+                    className="px-6 py-2 rounded-full bg-gradient-to-r from-cyan-400 to-violet-500 hover:scale-105 hover:shadow-[0px_0px_30px_rgba(6,182,212,0.8)] 
+                    duration-300 text-white font-semibold" >
+                    Hire Me
+                </button>
+            </Link>
+        </motion.nav >
 
-            <button
-                className="px-6 py-2 rounded-full
-
-        bg-gradient-to-r
-        from-cyan-400
-        to-violet-500
-
-        hover:scale-105
-        hover:shadow-[0px_0px_30px_rgba(6,182,212,0.8)]
-
-        duration-300
-
-        text-white font-semibold"
-            >
-
-                Hire Me
-
-            </button>
-
-        </motion.nav>
     )
 }
 
